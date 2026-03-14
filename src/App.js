@@ -59,3 +59,19 @@ export default function Board() {
  * To fix this you can use Fragments (<> and </>) to wrap multiple adjacent JSX elements:
  * 
  */
+
+
+/**
+ * 
+ * @returns Next, you’ll want to change the value of a square from empty to “X” when the user clicks on the square. With how you’ve built the board so far you would need to copy-paste the code that updates the square nine times (once for each square you have)! Instead of copy-pasting, React’s component architecture allows you to create a reusable component to avoid messy, duplicated code.
+ */
+
+/**
+ * 
+ * @returns First, you are going to copy the line defining your first square (<button className="square">1</button>) from your Board component into a new Square component:
+ * 
+ * Then you’ll update the Board component to render that Square component using JSX syntax:
+ */
+ function Square() {
+  return <button className="square">1</button>;
+}
