@@ -28,21 +28,21 @@ export default function Board() {
     also add numbering to the boxes */}
     {/* this make the tic-tac-toe board, function sqaure can be changed to board */}
     <div className="board-row">
-      <button className="square">1</button>
-      <button className="square">2</button>
-      <button className="square">3</button>
+      <Square />
+      <Square />
+      <Square />
     </div>
     
     <div className="board-row">
-      <button className="square">4</button>
-      <button className="square">5</button>
-      <button className="square">6</button>
+      <Square />
+      <Square />
+      <Square />
     </div>
     
     <div className="board-row">
-      <button className="square">7</button>
-      <button className="square">8</button>
-      <button className="square">9</button>
+      <Square />
+      <Square />
+      <Square />
     </div>
   
     </>
@@ -73,5 +73,5 @@ export default function Board() {
  * Then you’ll update the Board component to render that Square component using JSX syntax:
  */
  function Square() {
-  return <button className="square">1</button>;
+  return <button className="square">1</button>; //all sqaures will displat and "1"
 }
