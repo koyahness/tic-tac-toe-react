@@ -1,3 +1,5 @@
+import { useState } from 'react';
+
 /**The code in App.js creates a component. In React, a component is a piece of reusable code that represents a part of a user interface. Components are used to render, manage, and update the UI elements in your application. Let’s look at the component line by line to see what’s going on: */
 
 
@@ -75,6 +77,23 @@ export default function Board() {
 // function Square({ value }) indicates the Square component can be passed a prop called value.
 //To “escape into JavaScript” from JSX, you need curly braces. Add curly braces around value in JSX like so:
  function Square({ value }) {
-  return <button className="square">{value}</button>; //all sqaures will displat and "1"
+
+  // const [value, setValue] = useState(null);
+
+  function handleClick() {
+    console.log('clicked!');
+  }
+
+  //you want the Square component to “remember” that it got clicked, and fill it with an “X” mark. To “remember” things, components use state
+ 
+  //React provides a special function called useState that you can call from your component to let it “remember” things.
+
+  return <button className="square"  onClick={handleClick}>{value}</button>; //all sqaures will display a "1"
   // To fix this, you will use props to pass the value each square should have from the parent component (Board) to its child (Square).
 }
+
+//make interactive component
+/**
+ * Let’s fill the Square component with an X when you click it. Declare a function called handleClick inside of the Square. Then, add onClick to the props of the button JSX element returned from the Square:
+ * 
+ */
