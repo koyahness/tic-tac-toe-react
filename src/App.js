@@ -24,16 +24,29 @@
 export default function Square() {
   return (
     <>
-      <button className="square">X</button>
-      <button className="square">X</button>
-      <button className="square">X</button>
-      <button className="square">X</button>
-      <button className="square">X</button>
-      <button className="square">X</button>
-      <button className="square">X</button>
-      <button className="square">X</button>
-      <button className="square">X</button>
+    {/* group the boxes into divs so that they dont come out in a single line
+    also add numbering to the boxes */}
+    <div className="board-row">
+      <button className="square">1</button>
+      <button className="square">2</button>
+      <button className="square">3</button>
+    </div>
+    
+    <div className="board-row">
+      <button className="square">4</button>
+      <button className="square">5</button>
+      <button className="square">6</button>
+    </div>
+    
+    <div className="board-row">
+      <button className="square">7</button>
+      <button className="square">8</button>
+      <button className="square">9</button>
+    </div>
+  
     </>
+    // Oh no! The squares are all in a single line, not in a grid like you need for our board. 
+    // group the square into rows
   );
 }
 
