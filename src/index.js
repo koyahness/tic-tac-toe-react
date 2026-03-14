@@ -23,3 +23,7 @@ root.render(
     <App />
   </React.StrictMode>
 );
+
+/**
+ * document.getElementById('root') >> this get reference to the html element with the id "root". this is container element where the react app with be rendered
+ */
