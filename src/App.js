@@ -28,21 +28,21 @@ export default function Board() {
     also add numbering to the boxes */}
     {/* this make the tic-tac-toe board, function sqaure can be changed to board */}
     <div className="board-row">
-      <Square />
-      <Square />
-      <Square />
+      <Square value ="1"/>
+      <Square value ="2"/>
+      <Square value ="3"/>
     </div>
     
     <div className="board-row">
-      <Square />
-      <Square />
-      <Square />
+      <Square value ="4"/>
+      <Square value ="5"/>
+      <Square value ="6"/>
     </div>
     
     <div className="board-row">
-      <Square />
-      <Square />
-      <Square />
+      <Square value ="7"/>
+      <Square value ="8"/>
+      <Square value ="9"/>
     </div>
   
     </>
@@ -72,6 +72,9 @@ export default function Board() {
  * 
  * Then you’ll update the Board component to render that Square component using JSX syntax:
  */
- function Square() {
-  return <button className="square">1</button>; //all sqaures will displat and "1"
+// function Square({ value }) indicates the Square component can be passed a prop called value.
+//To “escape into JavaScript” from JSX, you need curly braces. Add curly braces around value in JSX like so:
+ function Square({ value }) {
+  return <button className="square">{value}</button>; //all sqaures will displat and "1"
+  // To fix this, you will use props to pass the value each square should have from the parent component (Board) to its child (Square).
 }
