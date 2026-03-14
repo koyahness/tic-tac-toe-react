@@ -30,21 +30,21 @@ export default function Board() {
     also add numbering to the boxes */}
     {/* this make the tic-tac-toe board, function sqaure can be changed to board */}
     <div className="board-row">
-      <Square value ="1"/>
-      <Square value ="2"/>
-      <Square value ="3"/>
+      <Square/>
+      <Square/>
+      <Square/>
     </div>
     
     <div className="board-row">
-      <Square value ="4"/>
-      <Square value ="5"/>
-      <Square value ="6"/>
+      <Square/>
+      <Square/>
+      <Square/>
     </div>
     
     <div className="board-row">
-      <Square value ="7"/>
-      <Square value ="8"/>
-      <Square value ="9"/>
+      <Square/>
+      <Square/>
+      <Square/>
     </div>
   
     </>
@@ -76,12 +76,15 @@ export default function Board() {
  */
 // function Square({ value }) indicates the Square component can be passed a prop called value.
 //To “escape into JavaScript” from JSX, you need curly braces. Add curly braces around value in JSX like so:
- function Square({ value }) {
+ function Square() {
 
-  // const [value, setValue] = useState(null);
+  const [value, setValue] = useState(null);
+  // value stores the value and setValue is a function that can be used to change the value. The null passed to useState is used as the initial value for this state variable, so value here starts off equal to null.
+
+  // Since the Square component no longer accepts props anymore, you’ll remove the value prop from all nine of the Square components created by the Board component:
 
   function handleClick() {
-    console.log('clicked!');
+    setValue('X');
   }
 
   //you want the Square component to “remember” that it got clicked, and fill it with an “X” mark. To “remember” things, components use state
