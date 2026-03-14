@@ -6,7 +6,9 @@ export default function Square() {
 
 /**
  * **The first line defines a function called Square.
+ * 
  * The export JavaScript keyword makes this function accessible outside of this file.
+ * 
  * The default keyword tells other files using your code that it’s the main function in your file
  * 
  * **The second line returns a button
