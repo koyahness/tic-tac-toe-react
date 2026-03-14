@@ -21,11 +21,12 @@
  *  */
 
 
-export default function Square() {
+export default function Board() {
   return (
     <>
     {/* group the boxes into divs so that they dont come out in a single line
     also add numbering to the boxes */}
+    {/* this make the tic-tac-toe board, function sqaure can be changed to board */}
     <div className="board-row">
       <button className="square">1</button>
       <button className="square">2</button>
